@@ -16,3 +16,7 @@ PLAN.md
 NOTES.md
 TODO.md
 openteslacam-legacy/
+
+# Apple's product bezels (Apple Design Resources): their license covers only apps on the App Store,
+# so they stay out of the repository and off the published site until HexCam is there.
+site/img/bezel-*

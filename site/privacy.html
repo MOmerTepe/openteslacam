@@ -1,51 +1,79 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="frameless">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · HexCam</title>
-<meta name="description" content="What HexCam does with your footage and data: it stays on your Mac.">
+<meta name="description" content="What HexCam does with your footage and data on Mac, iPhone and iPad: it is read on your device and stays there.">
 <link rel="canonical" href="https://hexcam.app/privacy.html">
-<link rel="icon" href="favicon.png">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="page">
-<div class="backdrop" aria-hidden="true"></div>
 
-<a class="top" href="./">
-  <img src="favicon.png" alt="" width="26" height="26">
-  <span>HexCam</span>
-</a>
-
-  <main class="prose">
-    <h1>Privacy</h1>
-    <p class="date">Last changed 25 November 2026.</p>
-
-    <p>HexCam has no account, no analytics and no advertising. Your footage, and the vehicle data inside it, are read on your Mac and stay there. Nothing is uploaded.</p>
-
-    <h2>What the app reads</h2>
-    <p>Only the folders you choose: the drive or folder you open, the library folder you pick for imports, and the folder you export into. macOS enforces this; the app runs in the system's sandbox and cannot read anything else.</p>
-
-    <h2>What it keeps</h2>
-    <p>Your settings, layouts and marks, and a list of the events you have imported, are kept on your Mac. They are not sent anywhere.</p>
-
-    <h2>When it uses the internet</h2>
-    <ul>
-      <li><b>The map.</b> The map is Apple Maps. To draw it, your Mac asks Apple for the map of the area the footage was recorded in, as any map on a Mac does. Apple's privacy policy covers that request.</li>
-      <li><b>Updates.</b> When it opens, the app asks GitHub once whether a newer version exists. The request carries the app's name and version and nothing about you or your footage. It can be switched off in Settings.</li>
-      <li><b>Purchases.</b> Buying Vehicle Data goes through the App Store. Apple handles the payment; the app learns only whether the purchase was made.</li>
+<header class="nav">
+  <nav class="nav-in" aria-label="HexCam">
+    <a class="brand" href="./">
+      <picture>
+        <source srcset="favicon-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="favicon.png" alt="" width="28" height="28" decoding="async">
+      </picture>
+      HexCam
+    </a>
+    <ul class="nav-links">
+      <li><a href="./#watch">Features</a></li>
+      <li><a href="./#compare">Compare</a></li>
+      <li><a href="./#free">What’s free</a></li>
+      <li><a href="privacy.html" aria-current="page">Privacy</a></li>
     </ul>
+    <span class="nav-soon">Coming soon</span>
+  </nav>
+</header>
 
-    <h2>This website</h2>
-    <p>This site sets no cookies and runs no trackers. It is hosted by GitHub Pages, which, like any web host, sees the address a request comes from.</p>
+<main class="prose">
+  <h1>Privacy</h1>
+  <p class="date">Last changed 4 December 2026.</p>
 
-    <h2>Questions</h2>
-    <p>Open an issue at <a href="https://github.com/MOmerTepe/openteslacam/issues">github.com/MOmerTepe/openteslacam/issues</a>.</p>
-  </main>
+  <p class="intro">HexCam has no account, no analytics and no advertising. On Mac, iPhone and iPad, your footage and the vehicle data inside it are read on your device and stay there, unless you turn on iCloud in the Mac app’s Settings. Then they are stored in your iCloud account and nowhere else.</p>
+
+  <h2>What the app reads</h2>
+  <ul>
+    <li><strong>On the Mac,</strong> only the folders you choose: the drive or folder you open, the library folder you pick for imports, and the folder you export into. macOS enforces this; the app runs in the system’s sandbox and cannot read anything else.</li>
+    <li><strong>On iPhone and iPad,</strong> its own library folder (in Files, under On My iPhone or On My iPad) and the folders you pick in Files, such as the car’s drive. iOS and iPadOS enforce this.</li>
+  </ul>
+
+  <h2>Photos</h2>
+  <p>On iPhone and iPad, HexCam asks to add to your photo library only when you choose Save Video for an export, and then only to add: it cannot read your photos.</p>
+
+  <h2>What it keeps</h2>
+  <p>Your settings, layouts and marks, and a list of the events you have imported, are kept on your device. They are not sent anywhere. With iCloud on, the Mac app also keeps notes on your Mac of what it has sent.</p>
+
+  <h2>When it uses the internet</h2>
+  <ul>
+    <li><strong>The map.</strong> The map is Apple Maps. To draw it, your device asks Apple for the map of the area the footage was recorded in, as any map does. Apple’s privacy policy covers that request.</li>
+    <li><strong>Updates.</strong> When it opens, the Mac app asks GitHub once whether a newer version exists. The request carries the app’s name and version and nothing about you or your footage. It can be switched off in Settings. The iPhone and iPad app does not check: the App Store updates it.</li>
+    <li><strong>iCloud, on the Mac, if you turn it on.</strong> Settings ▸ iCloud sends your library’s Saved and Sentry events (and Recent clips, if you choose) to your own private iCloud database, a clip at a time. It counts against your iCloud storage. Apple keeps it; HexCam’s developer cannot read it. Where and when each event happened, its route and its pictures are encrypted end to end, with keys only your devices hold; the video is stored encrypted by Apple. <strong>Remove from iCloud</strong> in Settings takes it all out again.</li>
+    <li><strong>Purchases.</strong> Buying Vehicle Data goes through the App Store. Apple handles the payment; the app learns only whether the purchase was made.</li>
+  </ul>
+
+  <h2>This website</h2>
+  <p>This site sets no cookies, runs no trackers and loads nothing from other sites. It is hosted by GitHub Pages, which, like any web host, sees the address a request comes from.</p>
+
+  <h2>Questions</h2>
+  <p>Open an issue at <a href="https://github.com/MOmerTepe/openteslacam/issues">github.com/MOmerTepe/openteslacam/issues</a>.</p>
+</main>
 
 <footer>
-  <a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a>
-  <span>HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+  <div class="wrap">
+    <a href="./">HexCam</a>
+    <a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a>
+    <span class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+  </div>
 </footer>
 
 </body>

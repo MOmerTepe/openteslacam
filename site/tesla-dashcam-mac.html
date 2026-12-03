@@ -1,79 +1,122 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="frameless">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to View Tesla Dashcam and Sentry Mode Footage on a Mac · HexCam</title>
-<meta name="description" content="Where a Tesla keeps its dashcam and Sentry Mode clips on the USB drive, why they are awkward to watch in QuickTime, and how to play all six cameras together on a Mac.">
+<meta name="description" content="Where a Tesla keeps its dashcam and Sentry Mode clips on the USB drive, why they are awkward to watch in QuickTime, and how to play all the cameras together on a Mac, with the car's speed and route.">
 <link rel="canonical" href="https://hexcam.app/tesla-dashcam-mac.html">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HexCam">
 <meta property="og:title" content="How to view Tesla dashcam and Sentry Mode footage on a Mac">
-<meta property="og:description" content="What is on the drive, and how to play every camera together.">
-<meta property="og:image" content="https://hexcam.app/screenshot-grid.jpg">
+<meta property="og:description" content="What is on the drive, and how to play all the cameras together.">
+<meta property="og:image" content="https://hexcam.app/img/mac-library-light-2400.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1400">
 <meta property="og:url" content="https://hexcam.app/tesla-dashcam-mac.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#08090c">
-<link rel="icon" href="favicon.png">
+<link rel="icon" href="favicon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon-dark.png" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="page">
-<div class="backdrop" aria-hidden="true"></div>
 
-<a class="top" href="./">
-  <img src="favicon.png" alt="" width="26" height="26">
-  <span>HexCam</span>
-</a>
-
-  <main class="prose">
-    <h1>Tesla dashcam footage on a Mac</h1>
-    <p class="date">How to view dashcam and Sentry Mode clips from the car's USB drive.</p>
-
-    <p>A Tesla records its cameras to the USB drive in the glovebox. Plug that drive into a Mac and the clips open in QuickTime, but one camera and one minute at a time. This page says what is on the drive and how to watch it as one recording.</p>
-
-    <h2>What is on the drive</h2>
-    <p>The drive has a folder named <code>TeslaCam</code> with three folders inside:</p>
-    <ul>
-      <li><b>SavedClips.</b> Dashcam footage you saved, by pressing the dashcam icon or sounding the horn.</li>
-      <li><b>SentryClips.</b> What Sentry Mode recorded while the car was parked.</li>
-      <li><b>RecentClips.</b> The last hour or so of driving, overwritten as the car goes on.</li>
+<header class="nav">
+  <nav class="nav-in" aria-label="HexCam">
+    <a class="brand" href="./">
+      <picture>
+        <source srcset="favicon-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="favicon.png" alt="" width="28" height="28" decoding="async">
+      </picture>
+      HexCam
+    </a>
+    <ul class="nav-links">
+      <li><a href="./#watch">Features</a></li>
+      <li><a href="./#compare">Compare</a></li>
+      <li><a href="./#free">What’s free</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
     </ul>
-    <p>Every minute is a separate MP4 file for each camera, named with the time and the camera: <code>2026-11-20_14-33-00-front.mp4</code>. Newer cars record six cameras (front, back, the two side repeaters and the two door pillars); older ones record four. A ten-minute event on a newer car is sixty files.</p>
+    <span class="nav-soon">Coming soon</span>
+  </nav>
+</header>
 
-    <h2>Why QuickTime is not enough</h2>
-    <ul>
-      <li>It plays one file, so you see one camera and lose the others.</li>
-      <li>Each file is a minute long, so anything that crosses a minute is split in two.</li>
-      <li>The speed, steering, braking and position the car writes into the video are not shown at all.</li>
-    </ul>
+<main class="prose">
+  <h1>Tesla dashcam footage on a Mac</h1>
+  <p class="date">How to view dashcam and Sentry Mode clips from the car’s USB drive.</p>
 
-    <h2>Watching it in HexCam</h2>
-    <img src="screenshot-grid.jpg" width="2400" height="1400" loading="lazy" alt="HexCam playing a Tesla dashcam event on a Mac: six cameras in a grid, a list of events, a map of the route and the car's speed along the timeline.">
-    <ol>
-      <li>Plug the car's USB drive into the Mac.</li>
-      <li>Open the drive, or its <code>TeslaCam</code> folder, in HexCam. Saved, Sentry and recent clips appear as a list of events.</li>
-      <li>Pick an event. All its cameras play together on one timeline, and the minutes run on as one recording.</li>
-    </ol>
-    <p>From there you can:</p>
-    <ul>
-      <li><b>Arrange the cameras.</b> A grid, one camera large with the rest around it, or a layout of your own.</li>
-      <li><b>See the car's data.</b> Speed, steering, brake, blinkers and Autopilot state along the timeline, and the route on a map, on clips that carry this data.</li>
-      <li><b>Import to the Mac.</b> Copy the drive into a library folder, checked file by file, so the drive can go back in the car.</li>
-      <li><b>Trim and export.</b> Mark a stretch and save it as the original video, or as one video with every camera in it.</li>
-    </ul>
-    <p>Playing, layouts, importing and exporting the original video are free. The car's data is a one-time purchase in the app.</p>
+  <p class="intro">A Tesla records its cameras to the USB drive in the glovebox. Plug that drive into a Mac and the clips open in QuickTime, but one camera and one minute at a time. This page says what is on the drive and how to watch it as one recording.</p>
 
-    <h2>What you need</h2>
-    <p>A Mac with Apple silicon and macOS 26 or later. HexCam is a native Mac app: the Mac's own video hardware decodes the six pictures, and the footage never leaves the Mac. See the <a href="privacy.html">privacy page</a>.</p>
+  <h2>What is on the drive</h2>
+  <p>The drive has a folder named <code>TeslaCam</code> with three folders inside:</p>
+  <ul>
+    <li><strong>SavedClips.</strong> Dashcam footage you saved, by pressing the dashcam icon or sounding the horn.</li>
+    <li><strong>SentryClips.</strong> What Sentry Mode recorded while the car was parked.</li>
+    <li><strong>RecentClips.</strong> The last hour or so of driving, overwritten as the car goes on.</li>
+  </ul>
+  <p>Every minute is a separate MP4 file for each camera, named with the time and the camera: <code>2026-11-16_13-37-00-front.mp4</code>. Newer cars record six cameras (front, back, the two side repeaters and the two door pillars); older ones record four. A ten-minute event on a newer car is sixty files.</p>
 
-    <h2>When</h2>
-    <p>HexCam is coming soon to the Mac App Store. <a href="./">See it at hexcam.app</a>.</p>
-  </main>
+  <h2>Why QuickTime is not enough</h2>
+  <ul>
+    <li>It plays one file, so you see one camera and lose the others.</li>
+    <li>Each file is a minute long, so anything that crosses a minute is split in two.</li>
+    <li>The speed, steering, braking and position the car writes into the video are not shown at all.</li>
+  </ul>
+
+  <h2>Watching it in HexCam</h2>
+  <figure>
+    <div class="device mac frame-mac">
+      <div class="screen">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" sizes="(min-width: 760px) 620px, 86vw"
+            srcset="img/mac-screen-focus-sidebar-dark-800.jpg 800w, img/mac-screen-focus-sidebar-dark-1600.jpg 1600w">
+          <img src="img/mac-screen-focus-sidebar-light-800.jpg" sizes="(min-width: 760px) 620px, 86vw"
+            srcset="img/mac-screen-focus-sidebar-light-800.jpg 800w, img/mac-screen-focus-sidebar-light-1600.jpg 1600w"
+            width="1600" height="1039" loading="lazy" decoding="async"
+            alt="HexCam playing a Tesla dashcam event on a Mac: events listed by day on the left with a map of the route, six cameras in a grid, and the car’s speed along the timeline with a readout of steering, speed, gear and brake.">
+        </picture>
+      </div>
+      <picture class="bezel">
+        <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-black-1000.webp 1000w, img/bezel-mac-black-2000.webp 2000w">
+        <img src="img/bezel-mac-silver-1000.webp" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-silver-1000.webp 1000w, img/bezel-mac-silver-2000.webp 2000w"
+          width="2000" height="1207" alt="" loading="lazy" decoding="async">
+      </picture>
+    </div>
+  </figure>
+  <ol>
+    <li>Plug the car’s USB drive into the Mac.</li>
+    <li>Open the drive, or its <code>TeslaCam</code> folder, in HexCam. Saved, Sentry and recent clips appear as a list of events by day, each with the reason the car saved it and the place.</li>
+    <li>Pick an event. All its cameras play together on one timeline, and the minutes play as one continuous recording.</li>
+  </ol>
+  <p>From there you can:</p>
+  <ul>
+    <li><strong>Arrange the cameras.</strong> Grid, Center, Driving, Front Focus, Rear Focus, or a layout of your own, made on a snapping grid. Double-click a camera to enlarge it.</li>
+    <li><strong>See the car’s data.</strong> Speed, steering, brake, blinkers, gear and Autopilot state under the cameras, the speed along the timeline, and the route on a map, for clips that include this data.</li>
+    <li><strong>Import to the Mac.</strong> Copy the drive into a library folder, checked file by file, so the drive can be cleared and go back in the car.</li>
+    <li><strong>Keep the library tidy.</strong> Archive, delete or trim events, combine several into one, or remove a camera from one.</li>
+    <li><strong>Export.</strong> Set In and Out and save the original video, or one video with all the cameras, the time, the vehicle data and the map.</li>
+  </ul>
+  <p>Playing, layouts, importing, managing the library and exporting the original video are free. Exporting all the cameras as one video is free too, with a small HexCam mark and without vehicle data. Vehicle data is a one-time purchase in the app.</p>
+
+  <h2>On iPhone and iPad</h2>
+  <p>HexCam also runs on iPhone and iPad. Connect the car’s drive over USB-C or with an adapter, pick its TeslaCam folder with HexCam’s folder button, and import its events into HexCam’s library, which is in the Files app under On My iPhone or On My iPad. Nothing is deleted from the drive. iPhone has layouts of its own, iPad has the same layouts as the Mac, and both have full screen with zoom up to 5×.</p>
+
+  <h2>What you need</h2>
+  <p>A Mac with Apple silicon and macOS 26 or later, an iPhone with iOS 26 or later, or an iPad with iPadOS 26 or later. HexCam decodes the video in hardware on each of them, and your footage stays on the device unless you turn on iCloud for your library on the Mac. See the <a href="privacy.html">privacy page</a>.</p>
+
+  <h2>When</h2>
+  <p>HexCam is coming soon to the App Store. <a href="./">See it at hexcam.app</a>.</p>
+</main>
 
 <footer>
-  <a href="privacy.html">Privacy</a>
-  <span>HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+  <div class="wrap">
+    <a href="./">HexCam</a>
+    <a href="privacy.html">Privacy</a>
+    <span class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+  </div>
 </footer>
 
 </body>
