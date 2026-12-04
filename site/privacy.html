@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="page">
+<a class="skip" href="#main">Skip to the content</a>
 
 <header class="nav">
   <nav class="nav-in" aria-label="HexCam">
@@ -25,17 +26,21 @@
       </picture>
       HexCam
     </a>
-    <ul class="nav-links">
-      <li><a href="./#watch">Features</a></li>
-      <li><a href="./#compare">Compare</a></li>
-      <li><a href="./#free">What’s free</a></li>
-      <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="playback.html">Playback</a></li>
+      <li><a href="vehicle-data.html">Vehicle Data</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="export.html">Export</a></li>
+      <li><a href="iphone-ipad.html">iPhone and iPad</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="free.html">What’s free</a></li>
     </ul>
     <span class="nav-soon">Coming soon</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden><span class="visually-hidden">Menu</span></button>
   </nav>
 </header>
 
-<main class="prose">
+<main class="prose" id="main">
   <h1>Privacy</h1>
   <p class="date">Last changed 4 December 2026.</p>
 
@@ -67,11 +72,37 @@
 
 <footer>
   <div class="wrap">
-    <a href="./">HexCam</a>
-    <a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a>
-    <span class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+    <nav class="sitemap" aria-label="All pages">
+      <div>
+        <h2>Features</h2>
+        <ul>
+          <li><a href="playback.html">Playback</a></li>
+          <li><a href="vehicle-data.html">Vehicle Data</a></li>
+          <li><a href="library.html">Library</a></li>
+          <li><a href="export.html">Export</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Devices</h2>
+        <ul>
+          <li><a href="iphone-ipad.html">iPhone and iPad</a></li>
+          <li><a href="compare.html">Compare</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>HexCam</h2>
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="free.html">What’s free</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</p>
   </div>
 </footer>
 
+<script src="film.js"></script>
 </body>
 </html>

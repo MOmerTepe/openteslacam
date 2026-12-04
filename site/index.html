@@ -61,20 +61,24 @@
 
 <header class="nav">
   <nav class="nav-in" aria-label="HexCam">
-    <a class="brand" href="./">
+    <a class="brand" href="./" aria-current="page">
       <picture>
         <source srcset="favicon-dark.png" media="(prefers-color-scheme: dark)">
         <img src="favicon.png" alt="" width="28" height="28" decoding="async">
       </picture>
       HexCam
     </a>
-    <ul class="nav-links">
-      <li><a href="#watch">Features</a></li>
-      <li><a href="#compare">Compare</a></li>
-      <li><a href="#free">What’s free</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="playback.html">Playback</a></li>
+      <li><a href="vehicle-data.html">Vehicle Data</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="export.html">Export</a></li>
+      <li><a href="iphone-ipad.html">iPhone and iPad</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="free.html">What’s free</a></li>
     </ul>
     <span class="nav-soon">Coming soon</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden><span class="visually-hidden">Menu</span></button>
   </nav>
 </header>
 
@@ -174,62 +178,18 @@
         </figure>
       </div>
     </div>
+    <p class="links reveal"><a class="go" href="iphone-ipad.html">On iPhone and iPad</a> <a class="go" href="compare.html">Compare the devices</a></p>
   </section>
 
-  <section class="section alt" id="watch">
+  <section class="section alt" id="features">
     <div class="wrap head reveal">
-      <p class="eyebrow">Watching</p>
-      <h2>All cameras on one timeline.</h2>
-      <p class="lede">The car saves a separate file for every camera and every minute. HexCam lines them up into one recording, so all the cameras show the same moment and the minutes play straight through.</p>
-    </div>
-    <div class="wrap">
-      <figure class="frame-phone-side reveal">
-        <div class="device phone side">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 736px, 92vw"
-                srcset="img/iphone-enlarged-dark-700.jpg 700w, img/iphone-enlarged-dark-1400.jpg 1400w">
-              <img src="img/iphone-enlarged-light-700.jpg" sizes="(min-width: 800px) 736px, 92vw"
-                srcset="img/iphone-enlarged-light-700.jpg 700w, img/iphone-enlarged-light-1400.jpg 1400w"
-                width="1400" height="644" loading="lazy" decoding="async"
-                alt="iPhone held sideways with the front camera enlarged, its name in the corner and a full screen button, beside the map and the controls.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-black-760.webp 760w, img/bezel-iphone-side-black-1520.webp 1520w">
-            <img src="img/bezel-iphone-side-silver-760.webp" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-silver-760.webp 760w, img/bezel-iphone-side-silver-1520.webp 1520w"
-              width="1520" height="737" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>Double-tap a camera to enlarge it, or double-click it on the Mac.</figcaption>
-      </figure>
-      <div class="facts">
-        <div class="reveal">
-          <h3>Five speeds.</h3>
-          <p>Play at 0.25×, 0.5×, 1×, 2× or 4×.</p>
-        </div>
-        <div class="reveal">
-          <h3>The event is marked.</h3>
-          <p>A mark on the timeline shows when the car says the event was triggered.</p>
-        </div>
-        <div class="reveal">
-          <h3>Gaps are shown.</h3>
-          <p>If recent clips are missing a stretch, the timeline shows the gap instead of skipping over it.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="data">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Vehicle Data</p>
-      <h2>Data the car records.</h2>
-      <p class="lede">A Tesla records its speed, steering wheel angle, brake, blinkers, gear, Autopilot state and GPS position inside the video, frame by frame. HexCam reads this data and shows it as the clip plays. Not every clip includes it.</p>
+      <h2>What HexCam does.</h2>
     </div>
     <div class="wide tiles">
-      <figure class="span-6 k-timeline reveal">
-        <h3>Speed on the timeline.</h3>
-        <p>The timeline is drawn as a graph of the speed over the whole event, so stops and sudden slowdowns are easy to find.</p>
+      <figure class="span-6 k-timeline card reveal">
+        <h3>All cameras on one timeline.</h3>
+        <p>The car saves a file for each camera and each minute. HexCam plays them together as one recording, at five speeds, in the layout you choose.</p>
+        <a class="go" href="playback.html">More about playback</a>
         <div class="pic">
           <picture>
             <source media="(max-width: 734px) and (prefers-color-scheme: dark)" sizes="90vw"
@@ -245,9 +205,10 @@
           </picture>
         </div>
       </figure>
-      <figure class="span-3 k-phone reveal">
+      <figure class="span-3 k-phone card reveal">
         <h3>Speed, steering, brake and more.</h3>
-        <p>Under the cameras: the speed, the steering wheel, the blinkers, the gear and the brake, updated frame by frame. Autopilot shows while it was engaged.</p>
+        <p>The data the car records in the video, shown under the cameras frame by frame, with the speed drawn along the timeline.</p>
+        <a class="go" href="vehicle-data.html">More about vehicle data</a>
         <div class="pic">
           <picture>
             <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1069px) 508px, 90vw"
@@ -259,9 +220,10 @@
           </picture>
         </div>
       </figure>
-      <figure class="span-3 k-phone reveal">
-        <h3>Where the car was.</h3>
-        <p>The car’s position and route on Apple Maps, with buttons for the map style, 3D, following the car, heading and zoom.</p>
+      <figure class="span-3 k-phone card reveal">
+        <h3>Follow the route.</h3>
+        <p>The car’s position and route on Apple Maps. The map follows the car as the clip plays.</p>
+        <a class="go" href="vehicle-data.html#map">More about the map</a>
         <div class="pic">
           <picture>
             <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1069px) 508px, 90vw"
@@ -273,319 +235,10 @@
           </picture>
         </div>
       </figure>
-    </div>
-  </section>
-
-  <section class="section alt" id="map">
-    <div class="wrap split">
-      <figure class="reveal">
-        <div class="device phone frame-phone">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 734px) 307px, 62vw"
-                srcset="img/iphone-map-dark-330.jpg 330w, img/iphone-map-dark-660.jpg 660w">
-              <img src="img/iphone-map-light-330.jpg" sizes="(min-width: 734px) 307px, 62vw"
-                srcset="img/iphone-map-light-330.jpg 330w, img/iphone-map-light-660.jpg 660w"
-                width="660" height="1435" loading="lazy" decoding="async"
-                alt="iPhone upright with the map pulled up under the front camera: the route as a blue line along a street, the car’s arrow on it, and buttons for the map style, 3D, following the car, heading and zoom.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="330px" srcset="img/bezel-iphone-black-330.webp 330w, img/bezel-iphone-black-660.webp 660w">
-            <img src="img/bezel-iphone-silver-330.webp" sizes="330px" srcset="img/bezel-iphone-silver-330.webp 330w, img/bezel-iphone-silver-660.webp 660w"
-              width="660" height="1361" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-      </figure>
-      <div class="copy reveal">
-        <p class="eyebrow">Map</p>
-        <h2>Follow the route.</h2>
-        <p>The route is drawn on Apple Maps, and the map follows the car as the clip plays. Keep north up or turn the map with the car, tilt it to 3D, switch to satellite, and zoom in or out.</p>
-        <p>When you open another event, the map moves over to where it happened.</p>
-        <p>On iPhone, pull the map up from below the controls. In landscape it sits in a column next to the cameras.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="layouts">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Layouts</p>
-      <h2>Choose how the cameras are arranged.</h2>
-      <p class="lede">Mac and iPad come with five layouts: Grid, Center, Driving, Front Focus and Rear Focus. On the Mac you can also make your own.</p>
-    </div>
-    <div class="wide" id="layout-tabs">
-      <div class="segments" role="tablist" aria-label="Layouts">
-        <button role="tab" id="tab-focus" aria-controls="panel-focus" aria-selected="true">Front Focus</button>
-        <button role="tab" id="tab-center" aria-controls="panel-center" aria-selected="false" tabindex="-1">Center</button>
-        <button role="tab" id="tab-own" aria-controls="panel-own" aria-selected="false" tabindex="-1">Your own</button>
-      </div>
-      <figure class="tab-panel" role="tabpanel" id="panel-focus" aria-labelledby="tab-focus">
-        <div class="device mac frame-mac">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 860px, 86vw"
-                srcset="img/mac-screen-focus-dark-800.jpg 800w, img/mac-screen-focus-dark-1600.jpg 1600w">
-              <img src="img/mac-screen-focus-light-800.jpg" sizes="(min-width: 1040px) 860px, 86vw"
-                srcset="img/mac-screen-focus-light-800.jpg 800w, img/mac-screen-focus-light-1600.jpg 1600w"
-                width="1600" height="1039" loading="lazy" decoding="async"
-                alt="The Front Focus layout on a Mac: the front camera large, the back camera and four side cameras smaller beside it.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-black-1000.webp 1000w, img/bezel-mac-black-2000.webp 2000w">
-            <img src="img/bezel-mac-silver-1000.webp" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-silver-1000.webp 1000w, img/bezel-mac-silver-2000.webp 2000w"
-              width="2000" height="1207" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>Front Focus: the front camera large, the other five beside it.</figcaption>
-      </figure>
-      <figure class="tab-panel" role="tabpanel" id="panel-center" aria-labelledby="tab-center">
-        <div class="device mac frame-mac">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 860px, 86vw"
-                srcset="img/mac-screen-center-dark-800.jpg 800w, img/mac-screen-center-dark-1600.jpg 1600w">
-              <img src="img/mac-screen-center-light-800.jpg" sizes="(min-width: 1040px) 860px, 86vw"
-                srcset="img/mac-screen-center-light-800.jpg 800w, img/mac-screen-center-light-1600.jpg 1600w"
-                width="1600" height="1039" loading="lazy" decoding="async"
-                alt="The Center layout on a Mac: the front camera in the middle, the back camera small under it, the side cameras in the four corners.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-black-1000.webp 1000w, img/bezel-mac-black-2000.webp 2000w">
-            <img src="img/bezel-mac-silver-1000.webp" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-silver-1000.webp 1000w, img/bezel-mac-silver-2000.webp 2000w"
-              width="2000" height="1207" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>Center: the front camera in the middle, the back camera under it, the side cameras around them.</figcaption>
-      </figure>
-      <figure class="tab-panel" role="tabpanel" id="panel-own" aria-labelledby="tab-own">
-        <div class="device mac frame-mac">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 860px, 86vw"
-                srcset="img/mac-screen-edit-dark-800.jpg 800w, img/mac-screen-edit-dark-1600.jpg 1600w">
-              <img src="img/mac-screen-edit-light-800.jpg" sizes="(min-width: 1040px) 860px, 86vw"
-                srcset="img/mac-screen-edit-light-800.jpg 800w, img/mac-screen-edit-light-1600.jpg 1600w"
-                width="1600" height="1039" loading="lazy" decoding="async"
-                alt="Editing a layout on a Mac: a dashed grid behind the cameras, a bracket at each camera’s corners to resize it by, each camera named, and a bar at the top reading Editing “Grid” with a Done button.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-black-1000.webp 1000w, img/bezel-mac-black-2000.webp 2000w">
-            <img src="img/bezel-mac-silver-1000.webp" sizes="(min-width: 1040px) 1000px, 96vw" srcset="img/bezel-mac-silver-1000.webp 1000w, img/bezel-mac-silver-2000.webp 2000w"
-              width="2000" height="1207" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>On the Mac, press ⌘E to edit a layout: drag cameras to new places, resize them from their corners (they snap to a grid) or hide them. Every change can be undone.</figcaption>
-      </figure>
-      <p class="note center reveal">On iPad you can choose a layout and hide cameras, and in landscape drag one camera onto another to swap them.</p>
-    </div>
-  </section>
-
-  <section class="section alt" id="iphone">
-    <div class="wrap split">
-      <figure class="reveal">
-        <div class="device phone frame-phone">
-          <div class="screen">
-            <video id="iphone-video" muted playsinline loop preload="metadata" controls
-              width="600" height="1304" poster="img/iphone-video-poster-light.jpg" data-poster-dark="img/iphone-video-poster-dark.jpg"
-              aria-label="HexCam playing on iPhone: the front camera large, the other five under it, the speed and the time changing as the car moves.">
-              <source src="video/iphone-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
-              <source src="video/iphone-light.mp4" type="video/mp4">
-            </video>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="330px" srcset="img/bezel-iphone-black-330.webp 330w, img/bezel-iphone-black-660.webp 660w">
-            <img src="img/bezel-iphone-silver-330.webp" sizes="330px" srcset="img/bezel-iphone-silver-330.webp 330w, img/bezel-iphone-silver-660.webp 660w"
-              width="660" height="1361" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <div class="video-row"><button class="play-toggle" type="button" data-video="iphone-video" hidden>Pause</button></div>
-      </figure>
-      <div class="copy reveal">
-        <p class="eyebrow">iPhone</p>
-        <h2>Layouts for iPhone.</h2>
-        <p>iPhone has four layouts of its own. <strong>Large Camera</strong> shows one camera large; tap a small one to swap it in. <strong>Front and Mirrors</strong> puts the back camera between the two side repeaters under the front camera, roughly where you see them from the driver’s seat. There are also <strong>Front and Back</strong> and <strong>Grid</strong>.</p>
-        <p>You can hide the map or the readout to make room for the cameras. The timeline is always shown.</p>
-      </div>
-    </div>
-    <div class="wide pair" style="margin-top: clamp(56px, 7vw, 96px)">
-      <figure class="reveal">
-        <div class="device phone side">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1240px) 550px, (min-width: 735px) 44vw, 90vw"
-                srcset="img/iphone-side-dark-700.jpg 700w, img/iphone-side-dark-1400.jpg 1400w">
-              <img src="img/iphone-side-light-700.jpg" sizes="(min-width: 1240px) 550px, (min-width: 735px) 44vw, 90vw"
-                srcset="img/iphone-side-light-700.jpg 700w, img/iphone-side-light-1400.jpg 1400w"
-                width="1400" height="644" loading="lazy" decoding="async"
-                alt="iPhone held sideways: the front camera large with the other five in a row under it, and on the right the map above the controls and readout.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-black-760.webp 760w, img/bezel-iphone-side-black-1520.webp 1520w">
-            <img src="img/bezel-iphone-side-silver-760.webp" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-silver-760.webp 760w, img/bezel-iphone-side-silver-1520.webp 1520w"
-              width="1520" height="737" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>In landscape: the cameras on the left, the map and the controls on the right.</figcaption>
-      </figure>
-      <figure class="reveal">
-        <div class="device phone side">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1240px) 550px, (min-width: 735px) 44vw, 90vw"
-                srcset="img/iphone-layout-menu-dark-700.jpg 700w, img/iphone-layout-menu-dark-1400.jpg 1400w">
-              <img src="img/iphone-layout-menu-light-700.jpg" sizes="(min-width: 1240px) 550px, (min-width: 735px) 44vw, 90vw"
-                srcset="img/iphone-layout-menu-light-700.jpg 700w, img/iphone-layout-menu-light-1400.jpg 1400w"
-                width="1400" height="644" loading="lazy" decoding="async"
-                alt="The layout menu open on iPhone: Full Screen, Show All Cameras, then Large Camera with a tick, Front and Mirrors, Front and Back and Grid.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-black-760.webp 760w, img/bezel-iphone-side-black-1520.webp 1520w">
-            <img src="img/bezel-iphone-side-silver-760.webp" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-silver-760.webp 760w, img/bezel-iphone-side-silver-1520.webp 1520w"
-              width="1520" height="737" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>The layout menu: the four layouts, full screen, and what to show.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section black" id="fullscreen">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Full screen on iPhone and iPad</p>
-      <h2>One camera on the whole screen.</h2>
-      <p class="lede">Full screen shows one camera on black. Pinch or double-tap to zoom in up to 5×, tap to hide the controls, and choose which data appears next to the picture.</p>
-    </div>
-    <div class="wrap">
-      <figure class="frame-phone-side reveal">
-        <div class="device phone side">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 736px, 92vw"
-                srcset="img/iphone-fullscreen-dark-700.jpg 700w, img/iphone-fullscreen-dark-1400.jpg 1400w">
-              <img src="img/iphone-fullscreen-light-700.jpg" sizes="(min-width: 800px) 736px, 92vw"
-                srcset="img/iphone-fullscreen-light-700.jpg 700w, img/iphone-fullscreen-light-1400.jpg 1400w"
-                width="1400" height="644" loading="lazy" decoding="async"
-                alt="Full screen on iPhone: the front camera alone on black, with 20 km/h, the blinker arrows, gear D and BRAKE beside it, and a bar under it with play, the timeline and the time.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-black-760.webp 760w, img/bezel-iphone-side-black-1520.webp 1520w">
-            <img src="img/bezel-iphone-side-silver-760.webp" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-iphone-side-silver-760.webp 760w, img/bezel-iphone-side-silver-1520.webp 1520w"
-              width="1520" height="737" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>Speed, blinkers, brake and Autopilot are shown at first. Gear and steering wheel can be added.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section" id="ipad">
-    <div class="wrap head reveal">
-      <p class="eyebrow">iPad</p>
-      <h2>Landscape or portrait.</h2>
-      <p class="lede">iPad is laid out like the Mac, in landscape or portrait: the events and the map in a sidebar, the cameras next to it. Hide the sidebar with its button or ⌃⌘S.</p>
-    </div>
-    <div class="ipads reveal">
-      <figure class="device tablet side">
-        <div class="screen">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1140px) 707px, (min-width: 735px) 62vw, 90vw"
-              srcset="img/ipad-sideways-dark-900.jpg 900w, img/ipad-sideways-dark-1800.jpg 1800w">
-            <img src="img/ipad-sideways-light-900.jpg" sizes="(min-width: 1140px) 707px, (min-width: 735px) 62vw, 90vw"
-              srcset="img/ipad-sideways-light-900.jpg 900w, img/ipad-sideways-light-1800.jpg 1800w"
-              width="1800" height="1241" loading="lazy" decoding="async"
-              alt="iPad held sideways: the library sidebar with events by day and the map, the six cameras in the Center layout, and the controls with the readout along the bottom.">
-          </picture>
-        </div>
-        <picture class="bezel">
-          <source media="(prefers-color-scheme: dark)" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-ipad-side-black-760.webp 760w, img/bezel-ipad-side-black-1520.webp 1520w">
-          <img src="img/bezel-ipad-side-silver-760.webp" sizes="(min-width: 800px) 760px, 96vw" srcset="img/bezel-ipad-side-silver-760.webp 760w, img/bezel-ipad-side-silver-1520.webp 1520w"
-            width="1520" height="1081" alt="" loading="lazy" decoding="async">
-        </picture>
-      </figure>
-      <figure class="device tablet">
-        <div class="screen">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1140px) 314px, (min-width: 735px) 28vw, 56vw"
-              srcset="img/ipad-upright-dark-480.jpg 480w, img/ipad-upright-dark-960.jpg 960w">
-            <img src="img/ipad-upright-light-480.jpg" sizes="(min-width: 1140px) 314px, (min-width: 735px) 28vw, 56vw"
-              srcset="img/ipad-upright-light-480.jpg 480w, img/ipad-upright-light-960.jpg 960w"
-              width="960" height="1393" loading="lazy" decoding="async"
-              alt="iPad held upright: the sidebar on the left, the front camera large on the right with the other cameras in rows of two under it.">
-          </picture>
-        </div>
-        <picture class="bezel">
-          <source media="(prefers-color-scheme: dark)" sizes="400px" srcset="img/bezel-ipad-black-400.webp 400w, img/bezel-ipad-black-800.webp 800w">
-          <img src="img/bezel-ipad-silver-400.webp" sizes="400px" srcset="img/bezel-ipad-silver-400.webp 400w, img/bezel-ipad-silver-800.webp 800w"
-            width="800" height="1124" alt="" loading="lazy" decoding="async">
-        </picture>
-      </figure>
-    </div>
-    <div class="wrap" style="margin-top: clamp(64px, 8vw, 104px)">
-      <div class="head left reveal" style="margin-bottom: 0">
-        <h3>Keyboard shortcuts.</h3>
-        <p class="note" style="font-size: 1.0625rem; margin-top: 0">With a keyboard attached, iPad shows the app’s menus in the menu bar, and iPad and iPhone use the same shortcuts as the Mac. On iPad, hold the pointer over a camera to see its name.</p>
-      </div>
-      <dl class="keys reveal">
-        <div><dt><kbd>Space</kbd></dt><dd>Play or pause</dd></div>
-        <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>5 seconds back or on</dd></div>
-        <div><dt><kbd>⇧←</kbd><kbd>⇧→</kbd></dt><dd>30 seconds back or on</dd></div>
-        <div><dt><kbd>,</kbd><kbd>.</kbd></dt><dd>One frame back or on</dd></div>
-        <div><dt><kbd>⌘←</kbd><kbd>⌘→</kbd></dt><dd>Previous or next segment</dd></div>
-        <div><dt><kbd>[</kbd><kbd>]</kbd></dt><dd>Slower or faster</dd></div>
-        <div><dt><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Previous or next event</dd></div>
-        <div><dt><kbd>⌘1</kbd><kbd>⌘2</kbd>…</dt><dd>Layouts</dd></div>
-        <div><dt><kbd>⌘⇧E</kbd></dt><dd>Export</dd></div>
-        <div><dt><kbd>⌘⌫</kbd></dt><dd>Delete</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section alt" id="events">
-    <div class="wrap split">
-      <div class="copy reveal">
-        <p class="eyebrow">Events</p>
-        <h2>Listed by day.</h2>
-        <p>Saved clips, Sentry Mode events and recent drives are listed by day, with the reason and the place the car recorded, such as “Saved from the dashcam · Atatürk” or “Object detected”.</p>
-        <p>Filter by Saved, Sentry or Recent. Recent clips are split into separate events wherever there is a break of more than five minutes. Encrypted clips are listed but can’t be played.</p>
-      </div>
-      <figure class="reveal">
-        <div class="device phone frame-phone">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 734px) 307px, 62vw"
-                srcset="img/iphone-list-dark-330.jpg 330w, img/iphone-list-dark-660.jpg 660w">
-              <img src="img/iphone-list-light-330.jpg" sizes="(min-width: 734px) 307px, 62vw"
-                srcset="img/iphone-list-light-330.jpg 330w, img/iphone-list-light-660.jpg 660w"
-                width="660" height="1435" loading="lazy" decoding="async"
-                alt="The library on iPhone: a filter for All, Saved, Sentry and Recent, events under day headings such as Saved from the dashcam in Erenköy, Trick or treat in Göztepe, Object detected in Berlin, and one Encrypted event with a lock. One row is swiped to show Delete and Archive.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="330px" srcset="img/bezel-iphone-black-330.webp 330w, img/bezel-iphone-black-660.webp 660w">
-            <img src="img/bezel-iphone-silver-330.webp" sizes="330px" srcset="img/bezel-iphone-silver-330.webp 330w, img/bezel-iphone-silver-660.webp 660w"
-              width="660" height="1361" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section" id="library">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Library</p>
-      <h2>A library on your Mac.</h2>
-      <p class="lede">On the Mac, HexCam can copy the clips from the car’s drive into a library folder, keeping Tesla’s folder structure. Every copied file is read back and checked against the original, and only checked files can be cleared from the drive, if you choose to, so it is ready to go back in the car.</p>
-    </div>
-    <div class="wide tiles">
-      <figure class="span-2 k-sidebar reveal">
-        <h3>Import when you plug in.</h3>
-        <p>Once you’ve chosen a library folder, the Mac notices the car’s drive when you plug it in. You choose which folders to import: Saved, Sentry and Recent.</p>
+      <figure class="span-2 md-2 k-sidebar card reveal">
+        <h3>Listed by day.</h3>
+        <p>Saved, Sentry and recent clips by day, with the reason and the place. Import them from the car’s drive, then archive, delete or trim.</p>
+        <a class="go" href="library.html">More about the library</a>
         <div class="pic">
           <picture>
             <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1069px) 308px, (min-width: 735px) 45vw, 90vw"
@@ -597,203 +250,32 @@
           </picture>
         </div>
       </figure>
-      <figure class="span-4 md-3 k-list reveal">
-        <h3>Archive or delete.</h3>
-        <p>Archive hides an event from the list until you unarchive it. Delete asks first. On the Mac, deleted events go to the Trash; iPhone and iPad have no Trash, so there they are deleted permanently. Swipe a row on iPhone, long-press it on iPad, or right-click it on the Mac.</p>
+      <figure class="span-4 md-4 k-poster card reveal">
+        <h3>Save a clip to share.</h3>
+        <p>Export each camera’s original video, or all the cameras in one light or dark video with the time, the data and the map.</p>
+        <a class="go" href="export.html">More about exporting</a>
         <div class="pic">
           <picture>
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1069px) 708px, 90vw"
-              srcset="img/detail-swipe-dark-603.jpg 603w, img/detail-swipe-dark-1206.jpg 1206w" width="1206" height="360">
-            <img src="img/detail-swipe-light-603.jpg" sizes="(min-width: 1069px) 708px, 90vw"
-              srcset="img/detail-swipe-light-603.jpg 603w, img/detail-swipe-light-1206.jpg 1206w"
-              width="1206" height="360" loading="lazy" decoding="async"
-              alt="A row in the iPhone library swiped aside under its day, 16 November 2026 Monday, showing a red Delete button and a yellow Archive button.">
+            <source media="(prefers-color-scheme: dark)" srcset="img/export-video-poster-dark.jpg" width="1600" height="900">
+            <img src="img/export-video-poster-light.jpg" width="1600" height="900" loading="lazy" decoding="async"
+              alt="A frame of a video exported from HexCam: six cameras with their names, and below them the map, the timeline, the time and date, and the readout.">
           </picture>
         </div>
       </figure>
-      <figure class="span-4 md-3 k-list reveal">
-        <h3>Trim without re-encoding.</h3>
-        <p>Keep only the part you need. The cut starts at the last whole second where every camera has a keyframe, so the video is not re-encoded.</p>
-        <div class="pic">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" sizes="(min-width: 1069px) 708px, 90vw"
-              srcset="img/detail-trim-dark-603.jpg 603w, img/detail-trim-dark-1206.jpg 1206w" width="1206" height="360">
-            <img src="img/detail-trim-light-603.jpg" sizes="(min-width: 1069px) 708px, 90vw"
-              srcset="img/detail-trim-light-603.jpg 603w, img/detail-trim-light-1206.jpg 1206w"
-              width="1206" height="360" loading="lazy" decoding="async"
-              alt="Trimming on iPhone: Start 13:37:54, Keeps 1:55, End 13:39:50, over the timeline with a yellow grip at each end of the part kept.">
-          </picture>
-        </div>
-      </figure>
-      <div class="span-2 reveal">
-        <h3>Imports skip what you removed.</h3>
-        <p>If you deleted or trimmed an event, the next import doesn’t bring the original back.</p>
-        <p class="small">On the Mac.</p>
+      <div class="span-3 card reveal">
+        <h3>What’s free.</h3>
+        <p>Watching, importing, managing and exporting footage are free. Vehicle Data is a one-time purchase that adds the speed, steering, brake, map and the rest of the data.</p>
+        <a class="go" href="free.html">Free and paid features</a>
       </div>
-      <div class="span-3 reveal">
-        <h3>On iPhone and iPad.</h3>
-        <p>Connect the car’s drive over USB-C or with an adapter, pick its TeslaCam folder with HexCam’s folder button, and import. The library is in the Files app under On My iPhone or On My iPad, and you can copy clips into it from a Mac with Finder. Nothing is deleted from the drive.</p>
-      </div>
-      <div class="span-3 reveal">
-        <h3>Combine, or remove a camera.</h3>
-        <p>On the Mac, merge several events into one, or remove one camera from an event.</p>
-        <p class="small">Archive, delete, trim and combine only work on events in your library, never on the car’s drive.</p>
+      <div class="span-3 card reveal">
+        <h3>No account, no analytics, no ads.</h3>
+        <p>Footage and its data are read on your device and stay there.</p>
+        <a class="go" href="privacy.html">How HexCam handles your data</a>
       </div>
     </div>
   </section>
 
-  <section class="section alt" id="export">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Export</p>
-      <h2>Save a clip to share.</h2>
-      <p class="lede">Export a whole event or part of it. On the Mac, set In and Out; on iPhone and iPad, drag the yellow ends of the export bar.</p>
-    </div>
-    <figure class="film-video wide reveal">
-      <video id="export-video" muted playsinline loop preload="metadata" controls
-        width="1600" height="900" poster="img/export-video-poster.jpg"
-        aria-label="An exported video playing: six cameras with their names, and below them the map, the timeline, the time and date, and the readout with the speed.">
-        <source src="video/export.mp4" type="video/mp4">
-      </video>
-      <div class="video-row"><button class="play-toggle" type="button" data-video="export-video" hidden>Pause</button></div>
-      <figcaption>A video exported from HexCam with all six cameras.</figcaption>
-    </figure>
-    <div class="wrap facts" style="grid-template-columns: 1fr 1fr">
-      <div class="reveal">
-        <h3>Original video.</h3>
-        <p>Each camera’s video is copied without re-encoding, with the vehicle data still inside, and the minutes are joined into one file per camera.</p>
-      </div>
-      <div class="reveal">
-        <h3>All cameras in one video.</h3>
-        <p>The cameras in your layout, with the date and time, the readout, the map (north up or heading up) and the camera names. 720p, 1080p or 4K, in HEVC, or H.264 on the Mac, encoded in hardware.</p>
-      </div>
-    </div>
-    <div class="wide pair" style="margin-top: clamp(64px, 8vw, 104px); align-items: center">
-      <figure class="reveal">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" sizes="(min-width: 735px) 420px, 80vw"
-            srcset="img/mac-export-sheet-dark-520.jpg 520w, img/mac-export-sheet-dark-1040.jpg 1040w">
-          <img src="img/mac-export-sheet-light-520.jpg" sizes="(min-width: 735px) 420px, 80vw"
-            srcset="img/mac-export-sheet-light-520.jpg 520w, img/mac-export-sheet-light-1040.jpg 1040w"
-            width="1040" height="1392" loading="lazy" decoding="async"
-            style="width: min(420px, 80%); margin: 0 auto; border-radius: 18px; box-shadow: var(--shadow)"
-            alt="The export sheet on a Mac: the event’s start and end, Original Cameras or Composited Video, resolution 720p, 1080p or 4K, HEVC or H.264, and switches for time and vehicle data, map, map orientation, camera names and the HexCam mark.">
-        </picture>
-        <figcaption>The export sheet on the Mac.</figcaption>
-      </figure>
-      <figure class="reveal">
-        <div class="device phone frame-phone">
-          <div class="screen">
-            <picture>
-              <source media="(prefers-color-scheme: dark)" sizes="(min-width: 734px) 307px, 62vw"
-                srcset="img/iphone-export-dark-330.jpg 330w, img/iphone-export-dark-660.jpg 660w">
-              <img src="img/iphone-export-light-330.jpg" sizes="(min-width: 734px) 307px, 62vw"
-                srcset="img/iphone-export-light-330.jpg 330w, img/iphone-export-light-660.jpg 660w"
-                width="660" height="1435" loading="lazy" decoding="async"
-                alt="Export on iPhone: the part from 13:36:49 to 13:39:50 on a timeline with yellow ends, Each Camera or One Video, 720p, 1080p or 4K, and switches for time and vehicle data, map, camera names and the HexCam mark.">
-            </picture>
-          </div>
-          <picture class="bezel">
-            <source media="(prefers-color-scheme: dark)" sizes="330px" srcset="img/bezel-iphone-black-330.webp 330w, img/bezel-iphone-black-660.webp 660w">
-            <img src="img/bezel-iphone-silver-330.webp" sizes="330px" srcset="img/bezel-iphone-silver-330.webp 330w, img/bezel-iphone-silver-660.webp 660w"
-              width="660" height="1361" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption>On iPhone and iPad, the finished video opens in the share sheet, where you can save it to Photos or Files or send it with AirDrop.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section" id="compare">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Compare</p>
-      <h2>Which device?</h2>
-      <p class="lede">What HexCam does on each device.</p>
-    </div>
-    <div class="wrap reveal">
-      <table class="compare">
-        <caption class="visually-hidden">What HexCam does on Mac, iPhone and iPad</caption>
-        <thead>
-          <tr>
-            <th scope="col"><span class="visually-hidden">Feature</span></th>
-            <th scope="col"><span class="device-icon icon-mac" aria-hidden="true"></span><span class="dev">Mac</span><span class="req">macOS 26 or later, Apple silicon</span></th>
-            <th scope="col"><span class="device-icon icon-iphone" aria-hidden="true"></span><span class="dev">iPhone</span><span class="req">iOS 26 or later</span></th>
-            <th scope="col"><span class="device-icon icon-ipad" aria-hidden="true"></span><span class="dev">iPad</span><span class="req">iPadOS 26 or later</span></th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="group"><th scope="rowgroup" colspan="4">Watching</th></tr>
-          <tr><th scope="row">All cameras in sync on one timeline</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Speed, steering, brake, blinkers, gear, Autopilot</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Map that follows the car</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Full screen camera, zoom up to 5×</th><td class="no"><span class="visually-hidden">No</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Keyboard shortcuts</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes, with a keyboard</span></td><td class="yes"><span class="visually-hidden">Yes, with a keyboard</span></td></tr>
-          <tr class="group"><th scope="rowgroup" colspan="4">Layouts</th></tr>
-          <tr><th scope="row">Grid, Center, Driving, Front Focus, Rear Focus</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Large Camera, Front and Mirrors, Front and Back, Grid</th><td class="no"><span class="visually-hidden">No</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td></tr>
-          <tr><th scope="row">Make and edit layouts on a snapping grid</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td><td class="no"><span class="visually-hidden">No</span></td></tr>
-          <tr class="group"><th scope="rowgroup" colspan="4">Library</th></tr>
-          <tr><th scope="row">Import from the car’s drive</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Clear the drive after a checked copy</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td><td class="no"><span class="visually-hidden">No</span></td></tr>
-          <tr><th scope="row">Archive, delete, trim</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">Combine events, remove a camera</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td><td class="no"><span class="visually-hidden">No</span></td></tr>
-          <tr><th scope="row">Keep the library in iCloud</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td><td class="no"><span class="visually-hidden">No</span></td></tr>
-          <tr class="group"><th scope="rowgroup" colspan="4">Export</th></tr>
-          <tr><th scope="row">Each camera’s original video</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">All cameras in one video, in HEVC</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td></tr>
-          <tr><th scope="row">The same in H.264</th><td class="yes"><span class="visually-hidden">Yes</span></td><td class="no"><span class="visually-hidden">No</span></td><td class="no"><span class="visually-hidden">No</span></td></tr>
-        </tbody>
-      </table>
-      <ul class="req-list">
-        <li>Mac: macOS 26 or later, Apple silicon.</li>
-        <li>iPhone: iOS 26 or later.</li>
-        <li>iPad: iPadOS 26 or later.</li>
-      </ul>
-      <p class="note">Vehicle data, the map and iCloud need the Vehicle Data purchase. Keyboard shortcuts on iPhone and iPad need a connected keyboard.</p>
-    </div>
-  </section>
-
-  <section class="section alt" id="free">
-    <div class="wrap head reveal">
-      <p class="eyebrow">Pricing</p>
-      <h2>What’s free.</h2>
-      <p class="lede">Watching, importing, managing and exporting footage are free. Vehicle Data is a one-time purchase that adds the speed, steering, brake, map and the rest of the data the car records.</p>
-    </div>
-    <div class="wrap offer">
-      <div class="reveal">
-        <h3>Free</h3>
-        <p class="sub">On every device.</p>
-        <ul>
-          <li>All cameras, in sync</li>
-          <li>All layouts</li>
-          <li>Importing, archiving, deleting and trimming</li>
-          <li>Exporting the original video</li>
-          <li>All cameras in one video, with a small HexCam mark and without vehicle data</li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <h3>Vehicle Data</h3>
-        <p class="sub">A one-time purchase that works on all your devices with the same Apple Account.</p>
-        <ul>
-          <li>The readout under the cameras</li>
-          <li>The speed graph on the timeline</li>
-          <li>The map that follows the car</li>
-          <li>Vehicle data and the map in exported video, no HexCam mark unless you want it, and a CSV file of the data</li>
-          <li>On the Mac, keeping your library in iCloud</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="privacy">
-    <div class="wrap head reveal" style="margin-bottom: 0">
-      <p class="eyebrow">Privacy</p>
-      <h2>No account, no analytics, no ads.</h2>
-      <p class="lede">Footage and its data are read on your device and stay there. If you turn on iCloud on the Mac, your library is stored in your iCloud account and nowhere else.</p>
-      <p class="note"><a href="privacy.html">How HexCam handles your data</a></p>
-    </div>
-  </section>
-
-  <section class="section alt end" id="available">
+  <section class="section end" id="available">
     <div class="wrap reveal">
       <picture>
         <source srcset="icon-dark.png" media="(prefers-color-scheme: dark)">
@@ -809,9 +291,34 @@
 
 <footer>
   <div class="wrap">
-    <a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a>
-    <a href="privacy.html">Privacy</a>
-    <span class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+    <nav class="sitemap" aria-label="All pages">
+      <div>
+        <h2>Features</h2>
+        <ul>
+          <li><a href="playback.html">Playback</a></li>
+          <li><a href="vehicle-data.html">Vehicle Data</a></li>
+          <li><a href="library.html">Library</a></li>
+          <li><a href="export.html">Export</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Devices</h2>
+        <ul>
+          <li><a href="iphone-ipad.html">iPhone and iPad</a></li>
+          <li><a href="compare.html">Compare</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>HexCam</h2>
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="free.html">What’s free</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</p>
   </div>
 </footer>
 

@@ -1,6 +1,7 @@
-// The home page's script. Nothing here is needed to read the page: without it the opening is the
-// headline and the picture, the videos have their own controls, and the layouts are shown one
-// under another.
+// The site's one script, on every page; each part looks for what it works on and does nothing
+// where it isn't. Nothing here is needed to read a page: without it the opening is the headline
+// and the picture, the videos have their own controls, the layouts are shown one under another,
+// and on a narrow screen the footer lists the pages the bar can't fit.
 //
 // The opening scene: scrolling through `.film` scrubs it from 0 to 1:
 //   0.00  six camera pictures adrift around the headline
@@ -26,12 +27,33 @@
   const start = 13 * 3600 + 32 * 60 + 48, length = 649;
   const two = (n) => String(n).padStart(2, "0");
   function transport() {
+    if (!scene || !scrub) return;
     const room = scene.offsetHeight - innerHeight;
     const at = room > 0 ? clamp((scrollY - scene.offsetTop) / room) : 0;
     played.style.transform = `scaleX(${at})`;
     const t = Math.round(start + at * length);
     clock.textContent = `${two(Math.floor(t / 3600))}:${two(Math.floor(t / 60) % 60)}:${two(t % 60)}`;
     scrub.classList.toggle("gone", scrollY > scene.offsetTop + room + innerHeight * 0.1);
+  }
+
+  // The pages' names, behind a button where the bar is too narrow for them (see the stylesheet).
+  function menu() {
+    const bar = document.querySelector(".nav");
+    const button = bar && bar.querySelector(".nav-toggle");
+    if (!button) return;
+    button.hidden = false;
+    const open = (on) => {
+      bar.classList.toggle("open", on);
+      button.setAttribute("aria-expanded", String(on));
+      document.documentElement.classList.toggle("menu-open", on);
+    };
+    button.addEventListener("click", () => open(!bar.classList.contains("open")));
+    addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && bar.classList.contains("open")) { open(false); button.focus(); }
+    });
+    bar.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => open(false)));
+    // Wide enough for the names in the bar again: the panel is gone, so nothing may stay locked.
+    matchMedia("(min-width: 920px)").addEventListener("change", (e) => { if (e.matches) open(false); });
   }
 
   // Things rise a few points into place as they first come into view.
@@ -249,10 +271,11 @@
     return true;
   }
 
+  menu();
   reveal();
   videos();
   tabs();
-  if (!film()) {
+  if (!film() && scrub) {
     addEventListener("scroll", transport, { passive: true });
     addEventListener("resize", transport);
     transport();

@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="page">
+<a class="skip" href="#main">Skip to the content</a>
 
 <header class="nav">
   <nav class="nav-in" aria-label="HexCam">
@@ -34,17 +35,21 @@
       </picture>
       HexCam
     </a>
-    <ul class="nav-links">
-      <li><a href="./#watch">Features</a></li>
-      <li><a href="./#compare">Compare</a></li>
-      <li><a href="./#free">What’s free</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="playback.html">Playback</a></li>
+      <li><a href="vehicle-data.html">Vehicle Data</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="export.html">Export</a></li>
+      <li><a href="iphone-ipad.html">iPhone and iPad</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="free.html">What’s free</a></li>
     </ul>
     <span class="nav-soon">Coming soon</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden><span class="visually-hidden">Menu</span></button>
   </nav>
 </header>
 
-<main class="prose">
+<main class="prose" id="main">
   <h1>Tesla dashcam footage on a Mac</h1>
   <p class="date">How to view dashcam and Sentry Mode clips from the car’s USB drive.</p>
 
@@ -93,16 +98,16 @@
   </ol>
   <p>From there you can:</p>
   <ul>
-    <li><strong>Arrange the cameras.</strong> Grid, Center, Driving, Front Focus, Rear Focus, or a layout of your own, made on a snapping grid. Double-click a camera to enlarge it.</li>
-    <li><strong>See the car’s data.</strong> Speed, steering, brake, blinkers, gear and Autopilot state under the cameras, the speed along the timeline, and the route on a map, for clips that include this data.</li>
-    <li><strong>Import to the Mac.</strong> Copy the drive into a library folder, checked file by file, so the drive can be cleared and go back in the car.</li>
-    <li><strong>Keep the library tidy.</strong> Archive, delete or trim events, combine several into one, or remove a camera from one.</li>
-    <li><strong>Export.</strong> Set In and Out and save the original video, or one video with all the cameras, the time, the vehicle data and the map.</li>
+    <li><strong><a href="playback.html#layouts">Arrange the cameras.</a></strong> Grid, Center, Driving, Front Focus, Rear Focus, or a layout of your own, made on a snapping grid. Double-click a camera to enlarge it.</li>
+    <li><strong><a href="vehicle-data.html">See the car’s data.</a></strong> Speed, steering, brake, blinkers, gear and Autopilot state under the cameras, the speed along the timeline, and the route on a map, for clips that include this data.</li>
+    <li><strong><a href="library.html#mac">Import to the Mac.</a></strong> Copy the drive into a library folder, checked file by file, so the drive can be cleared and go back in the car.</li>
+    <li><strong><a href="library.html">Keep the library tidy.</a></strong> Archive, delete or trim events, combine several into one, or remove a camera from one.</li>
+    <li><strong><a href="export.html">Export.</a></strong> Set In and Out and save the original video, or one light or dark video with all the cameras, the time, the vehicle data and the map.</li>
   </ul>
-  <p>Playing, layouts, importing, managing the library and exporting the original video are free. Exporting all the cameras as one video is free too, with a small HexCam mark and without vehicle data. Vehicle data is a one-time purchase in the app.</p>
+  <p>Playing, layouts, importing, managing the library and exporting the original video are free. Exporting all the cameras as one video is free too, with a small HexCam mark and without vehicle data. Vehicle data is a <a href="free.html">one-time purchase</a> in the app.</p>
 
   <h2>On iPhone and iPad</h2>
-  <p>HexCam also runs on iPhone and iPad. Connect the car’s drive over USB-C or with an adapter, pick its TeslaCam folder with HexCam’s folder button, and import its events into HexCam’s library, which is in the Files app under On My iPhone or On My iPad. Nothing is deleted from the drive. iPhone has layouts of its own, iPad has the same layouts as the Mac, and both have full screen with zoom up to 5×.</p>
+  <p>HexCam also runs on iPhone and iPad. Connect the car’s drive over USB-C or with an adapter, pick its TeslaCam folder with HexCam’s folder button, and import its events into HexCam’s library, which is in the Files app under On My iPhone or On My iPad. Nothing is deleted from the drive. iPhone has layouts of its own, iPad has the same layouts as the Mac, and both have full screen with zoom up to 5×. See <a href="iphone-ipad.html">HexCam on iPhone and iPad</a>.</p>
 
   <h2>What you need</h2>
   <p>A Mac with Apple silicon and macOS 26 or later, an iPhone with iOS 26 or later, or an iPad with iPadOS 26 or later. HexCam decodes the video in hardware on each of them, and your footage stays on the device unless you turn on iCloud for your library on the Mac. See the <a href="privacy.html">privacy page</a>.</p>
@@ -113,11 +118,37 @@
 
 <footer>
   <div class="wrap">
-    <a href="./">HexCam</a>
-    <a href="privacy.html">Privacy</a>
-    <span class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</span>
+    <nav class="sitemap" aria-label="All pages">
+      <div>
+        <h2>Features</h2>
+        <ul>
+          <li><a href="playback.html">Playback</a></li>
+          <li><a href="vehicle-data.html">Vehicle Data</a></li>
+          <li><a href="library.html">Library</a></li>
+          <li><a href="export.html">Export</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Devices</h2>
+        <ul>
+          <li><a href="iphone-ipad.html">iPhone and iPad</a></li>
+          <li><a href="compare.html">Compare</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>HexCam</h2>
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="free.html">What’s free</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="tesla-dashcam-mac.html">Tesla dashcam footage on a Mac</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="indie">HexCam is an independent app, not made or endorsed by Tesla, Inc.</p>
   </div>
 </footer>
 
+<script src="film.js"></script>
 </body>
 </html>
